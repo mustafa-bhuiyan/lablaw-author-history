@@ -39,7 +39,7 @@ public class AuthorHistoryService {
         int totalPages = 1;
 
         do {
-            ArticleResponse articleResponse = articleApiClient.getArticles(author);
+            ArticleResponse articleResponse = articleApiClient.getArticles(author, page);
             List<Article> articles = articleResponse.data();
 
             if (!articles.isEmpty()) {
