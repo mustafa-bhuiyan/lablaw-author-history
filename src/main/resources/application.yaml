@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: authorhistory
+
+hackerrank:
+  api:
+    base-url: https://jsonmock.hackerrank.com/api
+    connection-timeout: 3
+    read-timeout: 5
